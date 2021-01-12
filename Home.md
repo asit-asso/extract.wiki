@@ -1,3 +1,4 @@
+
 # EXTRACT : Documentation
 
 L’application EXTRACT permet **d’importer des commandes de données**
@@ -8,6 +9,8 @@ intervention humaine** !
 
 EXTRACT s’installe dans l’environnement informatique de chaque
 fournisseur de donnée.
+
+[[/images/ShemaBase.png|Schema de base]]
 
 ------------------------------------------------------------------------
 
@@ -20,25 +23,13 @@ Prérequis logiciels:
 -   PostgreSQL 9.4 ou supérieur
 -   Tomcat 7 à 9 en 64bit
 
-|        |                                                         |
-|--------|---------------------------------------------------------|
-| ![][3] | [Télécharger le fichier d’installation au format ZIP][] |
+[[/images/Download.png|Download EXTRACT]] [Téléchargez la dernière version](https://github.com/asit-asso/extract/releases/latest)
 
 Vous trouverez ci-dessous les manuels d’installation et d’exploitation
 qui vous guideront dans les différentes étapes de déploiement de
-l’outil.
+l’outil. Destinés aux services IT.
 
-table(noborder){width:600px}.  
-\|=. ![][4] \|=. ![][4] \|  
-\|=.  
-\*[Manuel d’installation][]  
-Destiné aux services IT  
-\|=.  
-\*[Manuel d’exploitation][]  
-Destiné aux services IT  
-\|
-
-![][1]
+[[/images/PDF.png|PDF]] [Manuel d’installation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelInstallation.pdf) [[/images/PDF.png|PDF]] [Manuel d’exploitation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelExploitation.pdf) 
 
 ------------------------------------------------------------------------
 
@@ -51,18 +42,10 @@ Une fois EXTRACT installé, veuillez :
 2.  démarrer la configuration “métier” d’EXTRACT en suivant les
     **\[\[Principales étapes de configuration\]\]**
 
-Vous retrouverez le manuel complet (configuration et utilisation)
+Vous retrouverez le manuel complet (configuration et utilisation), destiné aux administrateurs et utilisateurs
 ci-dessous :
 
-table(noborder){width:300px}.  
-\|=.![][4]\|=.\|  
-\|=.  
-\*[Manuel d’utilisation][]  
-Destiné aux administrateurs et utilisateurs  
-\|=.  
-\|
-
-![][1]
+[[/images/PDF.png|PDF]] [Manuel d’utilisation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelUtilisation.pdf) 
 
 ------------------------------------------------------------------------
 
