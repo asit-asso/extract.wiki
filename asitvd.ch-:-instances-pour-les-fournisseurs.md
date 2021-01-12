@@ -39,7 +39,7 @@ VD peut modifier ces accès.
 
 ## 4. Réplication des données
 
-**Tous les 3 mois**, les données de la PROD sont répliquées sur la
+Occasionnellement, les données de la PROD sont répliquées sur la
 VALID, selon un calendrier visible ici :  
 https://www.asitvd.ch/rcalendar.php  
 Toutes vos ressources seront alors mises à jour et remplacées par les
