@@ -2,8 +2,6 @@
 
 Réservé aux membres ASIT
 
-![SchemaReplication](/images/asitvd.ch/SchemaReplication.png)
-
 ## 1. Principes de base
 
 Le portail asitvd.ch est composé de deux environnements distincts :
@@ -17,8 +15,6 @@ Le portail asitvd.ch est composé de deux environnements distincts :
     uniquement à disposition des fournisseurs pour réaliser des tests.
     L’envoi des emails de notification est désactivé.
 
-![][1]
-
 ------------------------------------------------------------------------
 
 ## 2. Demande d’accès à la VALID
@@ -28,8 +24,6 @@ Le portail asitvd.ch est composé de deux environnements distincts :
 Veuillez adresser toute demande d’accès support@asitvd.ch en précisant
 l’IP publique (unique ou range) des machines qui devront y accéder
 (votre poste, serveur où sera installé EXTRACT, …).
-
-![][1]
 
 ------------------------------------------------------------------------
 
@@ -41,8 +35,6 @@ Pour des raisons de sécurité, les identifiants / mot de passe sont
 différents entre l’instance de PROD et de VALID. Seul l’équipe de l’ASIT
 VD peut modifier ces accès.
 
-![][1]
-
 ------------------------------------------------------------------------
 
 ## 4. Réplication des données
@@ -53,11 +45,4 @@ https://www.asitvd.ch/rcalendar.php
 Toutes vos ressources seront alors mises à jour et remplacées par les
 données de production.
 
-![][2]
-
-![][1]
-
-------------------------------------------------------------------------
-
-  [1]: https://projets.asitvd.ch/themes/asitvd/images/blank_small.png
-  [2]: SchemaReplication.png
+[[/images/asitvd.ch/SchemaReplication.png|SchemaReplication]]
