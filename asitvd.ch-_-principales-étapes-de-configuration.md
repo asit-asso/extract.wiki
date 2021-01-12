@@ -32,18 +32,13 @@ visible par EXTRACT via le webservice.
 EXTRACT vous permet la création de traitement et de tâches associées,
 comme par exemple : archivage de fichiers, extraction FME, ajout de
 remarques, …  
-\*  
-Celles-ci pourront ainsi être utilisée avec les règles des
-[Connecteurs][]
+
+Celles-ci pourront ainsi être utilisée avec les règles des connecteurs
 
 La configuration se fait par glisser-déposer, via l’interface de
 l’application.
 
-![][3]
-
-![][1]
-
-![][1]
+[[/images/asitvd.ch/Traitement.png|Traitement]]
 
 # 4. Configuration des règles du connecteur
 
@@ -51,19 +46,24 @@ Les règles permettent d’assigner un traitement à une demande en fonction
 des paramètres de celle-ci.  
 Elles sont exécutées de haut en bas dans l’ordre indiqué sur la page.
 
-![][1]
-
 ## 4.1 Comment configurer les règles ?
 
 Chaque règle doit correspondre à des paramètres spécifiques (produit,
 client, périmètre, …).  
-\*Elle doit également être affectée à un [Traitement][]
 
-Vous trouverez une aide en ligne pour l’utilisation de la syntax
+Elle doit également être affectée à un traitement
 
-  [1]: https://projets.asitvd.ch/themes/asitvd/images/blank_small.png
-  [2]: Warning.png
-  [Manuel d’utilisation]: https://projets.asitvd.ch/attachments/download/7296/Extract_ManuelUtilisation.pdf
-  [Connecteurs]: https://projets.asitvd.ch/projects/extracteur/wiki/Principales_%C3%A9tapes_de_configuration#section-4.*
-  [3]: Traitement.png
-  [Traitement]: https://projets.asitvd.ch/projects/extracteur/wiki/Principales_%C3%A9tapes_de_configuration#section-3.*
+Vous trouverez une aide en ligne pour l'utilisation de la syntaxe, en cliquant sur le bouton "aide".
+
+[[/images/asitvd.ch/Regles1.png|Regles1.png]]
+
+Si vous souhaitez par exemple, attribuer une condition à l'une de vos produit, vous pourrez utiliser l'instruction suivante :
+
+`productguid == "ID DE VOTRE RESSOURCE" `
+
+## 4.2 Comment obtenir les informations techniques de vos ressources ?
+
+Veuillez vous connecter à votre compte fournisseur sur asitvd.ch, puis rendez-vous dans la page "Mes ressources" -> "Exporter mes resources (xlsx)".
+
+[[/images/asitvd.ch/Regles2.png|Regles2.png]]
+
