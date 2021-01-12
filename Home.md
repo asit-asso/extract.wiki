@@ -37,10 +37,11 @@ l’outil. Destinés aux services IT.
 
 Une fois EXTRACT installé, veuillez :
 
-1.  vous connecter à l’interface web avec le compte “admin” (URL et mot de
-    passe à demander à votre service IT)
-2.  démarrer la configuration “métier” d’EXTRACT en suivant les
-    **\[\[Principales étapes de configuration\]\]**
+* vous connecter à l’interface web avec le compte “admin” (URL et mot de passe à demander à votre service IT)
+* configurez vos connecteurs et traitement dans EXTRACT
+* configurez votre shop pour recevoir des commandes
+
+Pour les membres ASIT, utilisez ce petit guide : [[asitvd.ch : principales étapes de configuration]]
 
 Vous retrouverez le manuel complet (configuration et utilisation), destiné aux administrateurs et utilisateurs
 ci-dessous :
