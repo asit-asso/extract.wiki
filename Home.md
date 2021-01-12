@@ -41,7 +41,7 @@ Une fois EXTRACT installé, veuillez :
 * configurez vos connecteurs et traitement dans EXTRACT
 * configurez votre shop pour recevoir des commandes
 
-Pour les membres ASIT, utilisez ce petit guide : [[asitvd.ch _ principales étapes de configuration]]
+Pour les membres ASIT, utilisez ce petit guide : [[asitvd.ch : principales étapes de configuration]]
 
 Vous retrouverez le manuel complet (configuration et utilisation), destiné aux administrateurs et utilisateurs
 ci-dessous :
@@ -50,9 +50,9 @@ ci-dessous :
 
 ------------------------------------------------------------------------
 
-# PROCÉDURE DE TESTS AVANT MISE EN DIFFUSION “AUTOMATIQUE”
+# Procédure de tests avant mise en diffusion “automatique”
 
-Description des procédures de tests avant et après réplications.
+Description des procédures de tests avant et après réplications. Pour membres fournisseurs ASIT.
 
 \[\[Prodécure de tests\|Voir les détails…\]\]
 
