@@ -15,11 +15,10 @@ fournisseur de donnée.
 
 Prérequis logiciels:
 
--   Serveur Windows ou Linux
--   Java 7 ou 8 (Oracle ou OpenJDK. Incompatible avec les versions &gt;=
-    JDK9)
+-   Serveur Windows ou Linux, 64bit
+-   Java 7 ou 8 en 64bit (Oracle ou OpenJDK. Incompatible avec les versions &gt;= JDK9)
 -   PostgreSQL 9.4 ou supérieur
--   Tomcat 7 à 9
+-   Tomcat 7 à 9 en 64bit
 
 |        |                                                         |
 |--------|---------------------------------------------------------|
