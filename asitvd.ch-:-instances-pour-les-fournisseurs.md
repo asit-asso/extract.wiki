@@ -1,6 +1,6 @@
 # asitvd.ch - Fonctionnement des instances PROD & VALID
 
-Réservé aux membres ASIT
+🔒 **Réservé aux membres ASIT**
 
 ## 1. Principes de base
 
