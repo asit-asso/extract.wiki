@@ -41,7 +41,7 @@ Une fois EXTRACT installé, veuillez :
 * configurez vos connecteurs et traitement dans EXTRACT
 * configurez votre shop pour recevoir des commandes
 
-Pour les membres ASIT, utilisez ce petit guide : [[asitvd.ch : principales étapes de configuration]]
+Pour les membres ASIT, utilisez ce petit guide : [[asitvd.ch _ principales étapes de configuration]]
 
 Vous retrouverez le manuel complet (configuration et utilisation), destiné aux administrateurs et utilisateurs
 ci-dessous :
