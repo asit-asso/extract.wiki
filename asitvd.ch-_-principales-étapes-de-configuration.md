@@ -23,9 +23,16 @@ visible par EXTRACT via le webservice.
     2.  url du service de VALID :
         https://valid.asitvd.ch/index.php?option=com\_easysdi\_shop&task=extract
 4.  Intervalle d’import en secondes : valeur comprise entre 60 et 3600
-5.  Pour les login et mot de passe : demander à l’équipe de l’ASIT VD de
+5.  Nombre de relances après erreur : valeur conseillée => 5
+6.  Pour les login et mot de passe : demander à l’équipe de l’ASIT VD de
     fournir ces informations
-6.  Taille maximale d’upload (Mo) : 2048
+7.  Taille maximale d’upload (Mo) : 2048
+8.  URL de détail de commande :
+    1.  url de PROD:
+        https://www.asitvd.ch/component/easysdi_shop/request/edit/{orderLabel}.html
+    2.  url de VALID :
+        https://valid.asitvd.ch/component/easysdi_shop/request/edit/{orderLabel}.html
+
 
 # 3. Création de traitements et tâches associées
 
