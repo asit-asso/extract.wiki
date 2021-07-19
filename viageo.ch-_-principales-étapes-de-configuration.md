@@ -57,5 +57,5 @@ Si vous souhaitez par exemple, attribuer une condition à l'une de vos produit, 
 
 Veuillez vous connecter à votre compte fournisseur sur viageo.ch, puis rendez-vous dans la page "Mes ressources" -> "Exporter (Excel)".
 
-[[/images/asitvd.ch/Regles2.png|Regles2.png]]
+[[/images/viageo.ch/Regles2.png|Regles2.png]]
 
