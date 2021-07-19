@@ -60,7 +60,7 @@ ci-dessous :
 # Procédure de tests avant mise en diffusion “automatique”
 
 Description des procédures de tests avant et après réplications.
-Pour membres fournisseurs ASIT : [[asitvd.ch _ procédures de tests]]
+Pour membres fournisseurs ASIT : [[viageo.ch _ procédures de tests]]
 
 
 
