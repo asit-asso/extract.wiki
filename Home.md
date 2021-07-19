@@ -10,7 +10,7 @@ intervention humaine** !
 EXTRACT s’installe dans l’environnement informatique de chaque
 fournisseur de donnée.
 
-[[/images/ShemaBase.png|Schema de base]]
+[[/images/SchemaBase.png|Schema de base]]
 
 ------------------------------------------------------------------------
 
