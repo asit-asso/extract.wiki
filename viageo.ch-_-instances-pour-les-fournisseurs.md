@@ -35,7 +35,7 @@ VALID.
 Toutes vos ressources seront alors mises à jour et remplacées par les
 données de production.
 
-[[/images/asitvd.ch/SchemaReplication.png|SchemaReplication]]
+[[/images/viageo.ch/SchemaReplication.png|SchemaReplication]]
 
 ## 4. Gestion des comptes d’extractions
 
