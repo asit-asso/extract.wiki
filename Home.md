@@ -32,9 +32,7 @@ Vous trouverez ci-dessous les manuels d’installation et d’exploitation
 qui vous guideront dans les différentes étapes de déploiement de
 l’outil. Destinés aux services IT.
 
-<!--- [[/images/PDF.png|PDF]] [Manuel d’installation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelInstallation.pdf) [[/images/PDF.png|PDF]] [Manuel d’exploitation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelExploitation.pdf) --->
-
-[[/images/PDF.png|PDF]] [Manuel d’installation](https://projets.asitvd.ch/attachments/download/11750/Extract_ManuelInstallation_v1.3.0.pdf) [[/images/PDF.png|PDF]] [Manuel d’exploitation](https://projets.asitvd.ch/attachments/download/11749/Extract_ManuelExploitation_v1.3.0.pdf) 
+[[/images/PDF.png|PDF]] [Manuel d’installation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelInstallation.pdf) [[/images/PDF.png|PDF]] [Manuel d’exploitation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelExploitation.pdf) 
 
 ------------------------------------------------------------------------
 
@@ -51,9 +49,7 @@ Pour les membres ASIT, utilisez ce petit guide : [[asitvd.ch _ principales étap
 Vous retrouverez le manuel complet (configuration et utilisation), destiné aux administrateurs et utilisateurs
 ci-dessous :
 
-<!--- [[/images/PDF.png|PDF]] [Manuel d’utilisation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelUtilisation.pdf) --->
-
-[[/images/PDF.png|PDF]] [Manuel d’utilisation](https://projets.asitvd.ch/attachments/download/11752/Extract_ManuelUtilisation_v1.3.0.pdf) 
+[[/images/PDF.png|PDF]] [Manuel d’utilisation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelUtilisation.pdf) 
 
 ------------------------------------------------------------------------
 
