@@ -2,7 +2,7 @@
 # EXTRACT : Documentation
 
 L’application EXTRACT permet **d’importer des commandes de données**
-déposées sur le portail ASIT VD, d’exécuter des tâches afin d’extraire
+déposées sur les portails ASIT viageo.ch et plans-reseaux.ch, d’exécuter des tâches afin d’extraire
 la donnée  
 demandée et de renvoyer le résultat vers le client, **possiblement sans
 intervention humaine** !
