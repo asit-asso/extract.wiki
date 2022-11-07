@@ -19,9 +19,9 @@ fournisseur de donnée.
 Prérequis logiciels:
 
 -   Serveur Windows ou Linux, 64bit
--   Java 7 ou 8 en 64bit (Oracle ou OpenJDK. Incompatible avec les versions &gt;= JDK9)
--   PostgreSQL 9.4 ou supérieur
--   Tomcat 7 à 9 en 64bit
+-   Java 17 (Oracle ou OpenJDK)
+-   PostgreSQL 12 ou supérieur
+-   Tomcat 9 (Extract n’est actuellement pas compatible avec Tomcat 10 en raison de l’utilisation de Spring Boot 2)
 
 <!--- [[/images/Download.png|Download EXTRACT]] [Téléchargez la dernière version](https://github.com/asit-asso/extract/releases/latest) --->
 
