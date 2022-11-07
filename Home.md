@@ -23,16 +23,13 @@ Prérequis logiciels:
 -   PostgreSQL 12 ou supérieur
 -   Tomcat 9 (Extract n’est actuellement pas compatible avec Tomcat 10 en raison de l’utilisation de Spring Boot 2)
 
-<!--- [[/images/Download.png|Download EXTRACT]] [Téléchargez la dernière version](https://github.com/asit-asso/extract/releases/latest) --->
-
-[[/images/Download.png|Download EXTRACT]] [Téléchargez la dernière version](https://projets.asitvd.ch/projects/extracteur/files)
-
+[[/images/Download.png|Download EXTRACT]] [Téléchargez la dernière version](https://github.com/asit-asso/extract/releases/latest)
 
 Vous trouverez ci-dessous les manuels d’installation et d’exploitation
 qui vous guideront dans les différentes étapes de déploiement de
 l’outil. Destinés aux services IT.
 
-[[/images/PDF.png|PDF]] [Manuel d’installation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelInstallation.pdf) [[/images/PDF.png|PDF]] [Manuel d’exploitation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelExploitation.pdf) 
+[[/images/PDF.png|PDF]] [Manuel d’installation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASIT_Extract_ManuelInstallation.pdf) [[/images/PDF.png|PDF]] [Manuel d’exploitation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASIT_Extract_ManuelExploitation.pdf) 
 
 ------------------------------------------------------------------------
 
@@ -49,7 +46,7 @@ Pour les membres ASIT, utilisez ce petit guide : [[viageo.ch-_-principales-étap
 Vous retrouverez le manuel complet (configuration et utilisation), destiné aux administrateurs et utilisateurs
 ci-dessous :
 
-[[/images/PDF.png|PDF]] [Manuel d’utilisation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASITVD_Extract_ManuelUtilisation.pdf) 
+[[/images/PDF.png|PDF]] [Manuel d’utilisation](https://github.com/asit-asso/extract/releases/latest/download/MAN_ASIT_Extract_ManuelUtilisation.pdf) 
 
 ------------------------------------------------------------------------
 
